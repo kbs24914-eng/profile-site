@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>김병수 | Profile</title>
+  <meta name="description" content="86년생, 고려대 방사선과, 삼성서울병원 방사선종양학과. 길음초→삼선중→동성고→군대→가족." />
+  <meta property="og:title" content="김병수 Profile" />
+  <meta property="og:description" content="뼈말라에서 방사선사까지, 그리고 아빠가 된 이야기" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/profile-subway.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <a class="nav-logo" href="#top">KB</a>
+    <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">소개</a></li>
+      <li><a href="#timeline">연혁</a></li>
+      <li><a href="#career">커리어</a></li>
+      <li><a href="#life">일상</a></li>
+      <li><a href="#memories">추억</a></li>
+      <li><a href="#share">공유</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="hero-bg"></div>
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="hero-eyebrow">1986 · Seoul</p>
+        <h1>김병수</h1>
+        <p class="hero-tagline">
+          길음초 인기남 → 뼈말라 → 응원단 열정 → 2군 운전병 →<br />
+          <strong>삼성서울병원 방사선종양학과</strong> · 아빠 ×2
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#timeline">이야기 보기</a>
+          <button class="btn btn-ghost" id="copyLinkBtn">링크 복사</button>
+        </div>
+      </div>
+      <div class="hero-gallery">
+        <figure class="photo-card photo-main">
+          <img src="images/profile-subway.png" alt="김병수 프로필 사진" width="400" height="500" />
+        </figure>
+        <figure class="photo-card photo-sub">
+          <img src="images/profile-elevator.png" alt="김병수 일상 사진" width="280" height="350" />
+        </figure>
+      </div>
+    </div>
+    <div class="scroll-hint" aria-hidden="true">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <p class="section-lead">서울에서 자란 86년생. 고등학교 때까지는 뼈말라였지만, 그 뒤로는 꽤 단단해졌습니다.</p>
+        <div class="about-grid">
+          <article class="card">
+            <span class="card-label">출생</span>
+            <h3>1986년생</h3>
+            <p>서울 거주 · 무주택, 열심히 살는 중</p>
+          </article>
+          <article class="card">
+            <span class="card-label">학창 시절</span>
+            <h3>길음초 → 삼선중 → 동성고</h3>
+            <p>초등학교 때는 인기 많았고, 고등 때까지는 뼈말라 체질이었습니다.</p>
+          </article>
+          <article class="card">
+            <span class="card-label">대학</span>
+            <h3>고려대 병설 보건대학</h3>
+            <p>2005년 방사선과 입학. 응원단·과동아리에 열심히 참여하며 지금까지 이어지는 좋은 친구들을 만났습니다.</p>
+          </article>
+          <article class="card">
+            <span class="card-label">가족</span>
+            <h3>2013년 결혼</h3>
+            <p>아들 둘. 중1, 초2. 가족이 제일 큰 자랑입니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="timeline">
+      <div class="container">
+        <h2 class="section-title">Timeline</h2>
+        <p class="section-lead">인기남부터 방사선사까지, 한 줄기 타임라인.</p>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <time>~2004</time>
+            <div>
+              <h3>길음초 · 삼선중 · 동성고</h3>
+              <p>초등학교 인기왕, 고등까지 뼈말라 시절.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <time>2005</time>
+            <div>
+              <h3>고려대 병설 보건대학 방사선과</h3>
+              <p>입학. 응원단·과동아리가 재밌어서 열심히 활동.</p>
+            </div>
+          </li>
+          <li class="timeline-item highlight">
+            <time>2006.04.20</time>
+            <div>
+              <h3>육군 입대</h3>
+              <p>50사단 33전차대대 운전병. 2군 산하 운전병 중 해병에 버금갈 만큼 힘든 군생활. 위병소 초병 하루 두 번 — 막사부터 5km라는 후문이 있음.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <time>제대 후</time>
+            <div>
+              <h3>좀 놀다가 복학</h3>
+              <p>군 생활 끝나고 잠시 쉬었다가 학교로 복귀.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <time>2012</time>
+            <div>
+              <h3>졸업</h3>
+              <p>방사선과 졸업. 각 병원에서 스카웃 제의가 쏟아짐.</p>
+            </div>
+          </li>
+          <li class="timeline-item highlight">
+            <time>2012~</time>
+            <div>
+              <h3>삼성서울병원 방사선종양학과</h3>
+              <p>졸업 후 바로 스카웃. 여러 병원이 모셔가려 난리였지만, 삼성서울병원 선택.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <time>2013</time>
+            <div>
+              <h3>결혼 · 아빠 되기</h3>
+              <p>결혼 후 아들 둘. 지금까지 함께 성장 중.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <time>now</time>
+            <div>
+              <h3>지금</h3>
+              <p>삼성서울병원 근무 · 등산·러닝 · 무주택이지만 행복 추구 중.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="career">
+      <div class="container">
+        <h2 class="section-title">Career</h2>
+        <div class="career-block">
+          <div class="career-main">
+            <h3>삼성서울병원 · 방사선종양학과</h3>
+            <p class="career-role">방사선사 (Radiation Therapist)</p>
+            <p>2012년 졸업 직후 스카웃. 국내 여러 병원에서 입사 제의를 받았고, 최종적으로 삼성서울병원에서 근무 중입니다.</p>
+            <ul class="career-tags">
+              <li>방사선치료</li>
+              <li>종양학</li>
+              <li>환자 케어</li>
+            </ul>
+          </div>
+          <aside class="career-aside card card-secret">
+            <button class="secret-toggle" id="secretToggle" type="button" aria-expanded="false">
+              🔒 공공연한 비밀 보기
+            </button>
+            <div class="secret-content" id="secretContent" hidden>
+              <p>삼성서울병원 가는 조건으로 <strong>동준이형</strong>을 백병원에 입사시켜 줬다. 본인은 아직 모르는 공공연한 비밀.</p>
+              <p class="secret-note">※ 이 페이지를 본 사람만 아는 이야기</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="life">
+      <div class="container">
+        <h2 class="section-title">Life</h2>
+        <div class="life-grid">
+          <article class="card life-card">
+            <span class="life-icon">🏃</span>
+            <h3>러닝</h3>
+            <p>10km 57분, 하프 약 2시간 15분. 꾸준히 달리는 중.</p>
+          </article>
+          <article class="card life-card">
+            <span class="life-icon">⛰️</span>
+            <h3>등산</h3>
+            <p>대모산 등 가벼운 산 자주. 몸과 마음 리셋.</p>
+          </article>
+          <article class="card life-card">
+            <span class="life-icon">👨‍👩‍👦‍👦</span>
+            <h3>가족</h3>
+            <p>아들 둘, 주말엔 가족 시간이 최우선.</p>
+          </article>
+          <article class="card life-card">
+            <span class="life-icon">🏠</span>
+            <h3>주거</h3>
+            <p>아직 무주택. 언젠가 우리 집도 있겠지.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="memories">
+      <div class="container container-wide">
+        <h2 class="section-title">Memories</h2>
+        <p class="section-lead">대학 응원단·과동아리에서 만난 친구들, 지금까지 이어지는 인연.</p>
+        <div class="memory-grid">
+          <figure class="memory-card memory-card-wide">
+            <button class="memory-thumb" type="button" data-full="images/memory-college.png" aria-label="대학 시절 친구 사진 크게 보기">
+              <img src="images/memory-college.png" alt="대학 시절 친구들과 함께" loading="lazy" />
+            </button>
+            <figcaption>
+              <span class="memory-era">대학 시절</span>
+              <p>고려대 방사선과, 응원단·과동아리에서 만난 친구들. 지금까지 이어지는 인연의 시작.</p>
+            </figcaption>
+          </figure>
+          <figure class="memory-card">
+            <button class="memory-thumb" type="button" data-full="images/memory-valley.png" aria-label="계곡 나들이 사진 크게 보기">
+              <img src="images/memory-valley.png" alt="친구들과 계곡에서" loading="lazy" />
+            </button>
+            <figcaption>
+              <span class="memory-era">친구들과</span>
+              <p>계곡 물가에서 웃고 떠들던 날. 간식 챙겨 가서 하루 종일 놀았던 기억.</p>
+            </figcaption>
+          </figure>
+          <figure class="memory-card">
+            <button class="memory-thumb" type="button" data-full="images/memory-meal.png" aria-label="집에서 식사 모임 사진 크게 보기">
+              <img src="images/memory-meal.png" alt="친구들과 집에서 식사" loading="lazy" />
+            </button>
+            <figcaption>
+              <span class="memory-era">모임</span>
+              <p>소반 앞에 둘러앉아 밥 먹던 따뜻한 시간. 오래된 친구들과의 일상.</p>
+            </figcaption>
+          </figure>
+          <figure class="memory-card">
+            <button class="memory-thumb" type="button" data-full="images/memory-golf.png" aria-label="스크린골프 친구들 사진 크게 보기">
+              <img src="images/memory-golf.png" alt="스크린골프장 친구들" loading="lazy" />
+            </button>
+            <figcaption>
+              <span class="memory-era">스크린골프</span>
+              <p>친구들과 스크린골프. 웃고 떠들며 보낸 여가의 한 장면.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="lightbox" id="lightbox" aria-label="추억 사진 확대">
+      <button class="lightbox-close" type="button" id="lightboxClose" aria-label="닫기">×</button>
+      <img src="" alt="" id="lightboxImg" />
+    </dialog>
+
+    <section class="section share-section" id="share">
+      <div class="container share-box">
+        <h2 class="section-title">Share</h2>
+        <p class="section-lead">이 페이지를 친구·동료에게 공유하세요. 인터넷에 올리면 링크 하나로 열립니다.</p>
+        <div class="share-actions">
+          <button class="btn btn-primary btn-lg" id="copyLinkBtn2">🔗 링크 복사하기</button>
+          <p class="share-status" id="shareStatus" role="status"></p>
+        </div>
+        <details class="deploy-hint">
+          <summary>직접 올리는 방법 (간단)</summary>
+          <ol>
+            <li><a href="https://app.netlify.com/drop" target="_blank" rel="noopener">Netlify Drop</a>에 <code>profile-site</code> 폴더를 드래그</li>
+            <li>생성된 URL(예: <code>random-name.netlify.app</code>)을 친구에게 전달</li>
+            <li>또는 GitHub Pages / Vercel 무료 호스팅 사용</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> 김병수 · Made with care</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
